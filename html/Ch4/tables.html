@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+    <style>
+
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #ff4757;
+  color: white;
+  padding: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+  transition: 0.3s;
+}
+
+caption {
+  caption-side: top;
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+
+</style>
+</head>
+<body>
+    <h1>Tables in HTML</h1>
+    <table>
+        <!-- Head of the table -->
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+        <!-- Body of the table -->
+        <tbody>
+            <tr>
+                <td>Carry</td>
+                <td>Software Developer</td>
+                <td>$7000</td>
+            </tr>
+            <tr>
+                <td>Larry</td>
+                <td>Software Developer Intern</td>
+                <td>$70</td>
+            </tr>
+            <tr>
+                <td>Rohan</td>
+                <td>ML Engineer</td>
+                <td>$9000</td>
+            </tr>
+            <tr>
+                <td colspan="3">Thanks</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

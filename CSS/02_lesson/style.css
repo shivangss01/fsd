@@ -1,0 +1,10 @@
+body{
+    font-size:22px;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.5;
+    background:papayawhip;
+    color:rgb(0,0,255);
+}
+p{
+    color:rgba(187, 148, 19, 0.5);
+}

@@ -1,0 +1,224 @@
+/* ===== BASIC RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #e23744; /* Zomato Red */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+header ul li a:hover {
+    color: #ffd1d1;
+}
+
+/* Logo */
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    position: relative;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: url('../img/bgd.jpg') no-repeat center center/cover;
+    overflow: hidden;
+}
+
+/* Dark overlay */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 0;
+}
+
+/* Hero Logo */
+.hero img {
+    height: 90px;
+    width: auto;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 1;
+    filter: brightness(0) invert(1);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Hero text */
+.hero p {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+    animation: slideUp 1.5s ease-out;
+}
+
+/* Search input */
+.hero input {
+    width: 450px;
+    max-width: 90%;
+    padding: 15px 20px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    color: #333;
+    background: #fff;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.4);
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* ===== ABOUT SECTION ===== */
+.about {
+    background-color: #fff;
+    padding: 80px 10%;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+.about h2 {
+    font-size: 2.3rem;
+    color: #e23744;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* ===== CARDS SECTION ===== */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 15px;
+    padding: 30px 20px;
+    width: 280px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(255, 0, 0, 0.25);
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #e23744;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #e23744;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    header ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero p {
+        font-size: 1.6rem;
+        padding: 0 20px;
+    }
+
+    .hero input {
+        width: 80%;
+    }
+
+    .about {
+        padding: 50px 5%;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}

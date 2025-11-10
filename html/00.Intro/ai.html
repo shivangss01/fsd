@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Useful Links with Clock</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        #clock {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        a {
+            display: inline-block;
+            margin: 15px;
+            padding: 12px 20px;
+            text-decoration: none;
+            color: white;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+        .google { background-color: #4285F4; }
+        .facebook { background-color: #1877F2; }
+        .youtube { background-color: #FF0000; }
+        .twitter { background-color: #1DA1F2; }
+        a:hover {
+            transform: scale(1.05);
+            opacity: 0.85;
+        }
+        main {
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Popular Websites</h1>
+        <div id="clock">00:00:00</div>
+    </header>
+
+    <main>
+        <a href="https://www.google.com" class="google" target="_blank">Google</a>
+        <a href="https://www.facebook.com" class="facebook" target="_blank">Facebook</a>
+        <a href="https://www.youtube.com" class="youtube" target="_blank">YouTube</a>
+        <a href="https://www.twitter.com" class="twitter" target="_blank">Twitter</a>
+    </main>
+
+    <script>
+        function updateClock() {
+            const clock = document.getElementById('clock');
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            clock.textContent = `${hours}:${minutes}:${seconds}`;
+        }
+        setInterval(updateClock, 1000);
+        updateClock(); // initial call
+    </script>
+</body>
+</html>

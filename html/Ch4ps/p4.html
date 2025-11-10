@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Board</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            max-width: 700px;
+            background-color: white;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        caption {
+            caption-side: top;
+            font-size: 1.5em;
+            font-weight: bold;
+            padding: 15px;
+            background-color: #0072ff;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            text-align: center;
+            padding: 12px;
+        }
+
+        th {
+            background-color: #00a8ff;
+            color: white;
+            font-size: 1.1em;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #e0f7ff;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Scoreboard @ CricGram</caption>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Score</th>
+                <th>Match V/S</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Aviral</td>
+                <td>56</td>
+                <td>India V/S Australia</td>
+            </tr>
+            <tr>
+                <td>Anubhav</td>
+                <td>66</td>
+                <td>India V/S Croatia</td>
+            </tr>
+            <tr>
+                <td>Akash</td>
+                <td>70</td>
+                <td>India V/S Croatia</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

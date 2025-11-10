@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelStud.com-Book your travel to Bali</title>
+    <style>
+        /* Page background and font setup */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Form container */
+        form {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            width: 350px;
+        }
+
+        /* Form heading */
+        form::before {
+            content: "Travel Booking Form ✈️";
+            display: block;
+            text-align: center;
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #0077b6;
+            margin-bottom: 20px;
+        }
+
+        /* Label styling */
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        /* Input fields and textarea */
+        input, textarea {
+            width: 100%;
+            padding: 10px 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: 0.3s;
+        }
+
+        /* Focus effect */
+        input:focus, textarea:focus {
+            border-color: #0077b6;
+            box-shadow: 0 0 5px rgba(0, 119, 182, 0.3);
+            outline: none;
+        }
+
+        /* Submit button */
+        button {
+            width: 100%;
+            background-color: #0077b6;
+            color: white;
+            font-size: 1em;
+            padding: 10px 0;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #005f87;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <div>
+            <label for="name">Name:</label>
+            <input id="name" type="text" placeholder="Enter your name">
+        </div>
+        <div>
+            <label for="age">Age:</label>
+            <input id="age" type="number" placeholder="Enter your age">
+        </div>
+        <div>
+            <label for="phone">Phone:</label>
+            <input id="phone" type="tel" placeholder="Enter your phone number">
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="Enter email id">
+        </div>
+        <div>
+            <label for="address">Address:</label>
+            <textarea name="address" id="address" type="text">Enter the address</textarea>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</body>
+</html>
